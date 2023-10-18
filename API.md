@@ -99,14 +99,38 @@ Content-Type: application/json
 
 ### 员工列表
 
+### 添加员工
+
+### 删除员工
+
+### 修改员工
+
 ### 添加社团
 
 ### 删除社团
 
 ### 审核社团
 
-### 用户
+### 审核活动
+
+### 用户 `/api/society/user`
 
 ## 社团 `/api/societies/:societyId`
 
 ### 成员列表
+
+### 添加成员
+
+### 删除成员
+
+### 设置管理员
+
+### 申请列表
+
+### 同意申请
+
+### 拒绝申请
+
+### 创建活动
+
+### 用户 `/api/societies/:societyId/user`
