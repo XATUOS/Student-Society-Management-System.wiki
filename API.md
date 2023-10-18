@@ -23,7 +23,8 @@ GET /api/captcha HTTP/1.1
 * Response
   ```json
   {
-    "captcha": "captcha"
+    "captcha": "captchaId",
+    "image": "imageFileId"
   }
   ```
 
@@ -52,3 +53,60 @@ Content-Type: multipart/form-data
     "id": "id"
   }
   ```
+
+## 用户 `/api/user`
+
+### 注册
+
+```http request
+POST /api/user/register HTTP/1.1
+Content-Type: application/json
+```
+
+* Data
+  ```json
+  {
+    "username": "username",
+    "password": "password",
+    "email": "email",
+    "phone": "phone",
+    "captcha": "captchaId",
+    "code": "code"
+  }
+  ```
+* Response
+  ```json
+  {
+    "id": "id",
+    "username": "username",
+    "token": "token"
+  }
+  ```
+
+### 登录
+
+### 创建的社团列表
+
+### 管理的社团列表
+
+### 加入的社团列表
+
+### 申请创建社团
+
+### 申请加入社团
+
+## 社团服务中心 `/api/society`
+
+### 员工列表
+
+### 添加社团
+
+### 删除社团
+
+### 审核社团
+
+### 用户
+
+## 社团 `/api/societies/:societyId`
+
+### 成员列表
